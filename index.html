@@ -745,6 +745,11 @@ window.WORLD_COUNTRIES={"type":"FeatureCollection","features":[{"type":"Feature"
   .toptabs button { border:0; background:none; padding:4px 10px; cursor:pointer; font:inherit; font-size:14px; color:var(--muted); border-bottom:2px solid transparent; }
   .toptabs button:hover { color:var(--ink); }
   .toptabs button.on { color:var(--ink); border-bottom-color:var(--accent); }
+  #credits { max-width:760px; margin:auto; padding:16px 24px 56px; }
+  .about h3 { font-size:17px; margin:22px 0 8px; }
+  .about details { margin:-8px 0 14px 2em; font-size:14px; }
+  .about summary { cursor:pointer; color:var(--accent); }
+  .about .items .ref { margin:6px 0; }
   #reading { max-width:760px; margin:auto; padding:16px 24px 56px; }
   .about .noind { text-indent:0; }
   .about .ref { text-indent:-2em; padding-left:2em; overflow-wrap:anywhere; }
@@ -753,7 +758,7 @@ window.WORLD_COUNTRIES={"type":"FeatureCollection","features":[{"type":"Feature"
 </head>
 <body>
 <header>
-  <div class="toprow"><h1>Serpentinite Gallery</h1><nav class="toptabs"><button data-v="about">About</button><button data-v="reading">Further reading</button></nav></div>
+  <div class="toprow"><h1>Serpentinite Gallery</h1><nav class="toptabs"><button data-v="about">About</button><button data-v="reading">Further reading</button><button data-v="credits">Credits</button></nav></div>
   <p class="sub">Serpentinite in its natural state and processed into art, sculpture and buildings. <span id="count"></span></p>
   <div class="bar">
     <div class="filters" id="filters"></div>
@@ -787,6 +792,35 @@ window.WORLD_COUNTRIES={"type":"FeatureCollection","features":[{"type":"Feature"
     <p class="ref">Sleep, N. H., Bird, D. K., &amp; Pope, E. C. (2011). Serpentinite and the dawn of life. <i>Philosophical Transactions of the Royal Society B: Biological Sciences, 366</i>(1580), 2857–2869. <a href="https://doi.org/10.1098/rstb.2011.0129" target="_blank" rel="noopener">https://doi.org/10.1098/rstb.2011.0129</a></p>
     <p class="ref">Suda, K., Ueno, Y., Yoshizaki, M., Nakamura, H., Kurokawa, K., Nishiyama, E., Yoshino, K., Hongoh, Y., Kawachi, K., Omori, S., Yamada, K., Yoshida, N., &amp; Maruyama, S. (2014). Origin of methane in serpentinite-hosted hydrothermal systems: The CH₄–H₂–H₂O hydrogen isotope systematics of the Hakuba Happo hot spring. <i>Earth and Planetary Science Letters, 386</i>, 112–125. <a href="https://doi.org/10.1016/j.epsl.2013.11.001" target="_blank" rel="noopener">https://doi.org/10.1016/j.epsl.2013.11.001</a></p>
     <p class="ref">Visalli, R., Navarro, R., Buccione, R., Indelicato, V., Rizzo, G., Cirrincione, R., &amp; Punturo, R. (2025). Multi-analytical characterization of serpentinite rocks employed as stone material: An example from Andalusia (Southern Spain), Basilicata, and Calabria (Southern Italy). <i>Minerals, 15</i>(5), Article 522. <a href="https://doi.org/10.3390/min15050522" target="_blank" rel="noopener">https://doi.org/10.3390/min15050522</a></p>
+    <p class="back"><a href="#" data-back="1">← Back to the gallery</a></p>
+  </article>
+</section>
+<section id="credits" class="page" hidden>
+  <article class="about">
+    <h2>Credits</h2>
+    <p class="noind">The images and information in this gallery come from the sources below, listed in MLA 9 format. Open a source to see the citation for every item taken from it. Each item's citation also appears on its card.</p>
+    <h3>Image and object sources</h3>
+    <div class="src" data-k="1stdibs"><p class="ref">1stDibs. <i>1stDibs</i>, <a href="https://www.1stdibs.com" target="_blank" rel="noopener">www.1stdibs.com</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="berlin"><p class="ref">Ägyptisches Museum und Papyrussammlung, Staatliche Museen zu Berlin. <i>museum-digital: global</i>, <a href="https://global.museum-digital.org" target="_blank" rel="noopener">global.museum-digital.org</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="antiques"><p class="ref">Antiques Boutique. <i>Antiques Boutique</i>, <a href="https://www.antiquesboutique.com" target="_blank" rel="noopener">www.antiquesboutique.com</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="aic"><p class="ref">Art Institute of Chicago. <i>Art Institute of Chicago Collection</i>, <a href="https://www.artic.edu/collection" target="_blank" rel="noopener">www.artic.edu/collection</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="cma"><p class="ref">Cleveland Museum of Art. <i>Cleveland Museum of Art Collection Online</i>, <a href="https://www.clevelandart.org/art/collection/search" target="_blank" rel="noopener">www.clevelandart.org/art/collection/search</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="happo"><p class="ref">Happo-one Kaihatsu K.K. <i>白馬八方温泉【公式】</i>, <a href="https://hakuba-happo-onsen.jp" target="_blank" rel="noopener">hakuba-happo-onsen.jp</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="insta"><p class="ref">Instagram. <i>Instagram</i>, Meta, <a href="https://www.instagram.com" target="_blank" rel="noopener">www.instagram.com</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="met"><p class="ref">The Metropolitan Museum of Art. <i>The Met Collection</i>, <a href="https://www.metmuseum.org/art/collection" target="_blank" rel="noopener">www.metmuseum.org/art/collection</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="mfa"><p class="ref">Museum of Fine Arts, Boston. <i>MFA Collections Search</i>, <a href="https://collections.mfa.org" target="_blank" rel="noopener">collections.mfa.org</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="tepapa"><p class="ref">Museum of New Zealand Te Papa Tongarewa. <i>Collections Online</i>, <a href="https://collections.tepapa.govt.nz" target="_blank" rel="noopener">collections.tepapa.govt.nz</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="nhm"><p class="ref">Natural History Museum, London. <i>Data Portal</i>, <a href="https://data.nhm.ac.uk" target="_blank" rel="noopener">data.nhm.ac.uk</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="pook"><p class="ref">Pook &amp; Pook. <i>Pook &amp; Pook Live</i>, <a href="https://live.pookandpook.com" target="_blank" rel="noopener">live.pookandpook.com</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="si"><p class="ref">Smithsonian Institution. <i>Smithsonian Collections Search</i>, <a href="https://collections.si.edu" target="_blank" rel="noopener">collections.si.edu</a>. Includes the National Museum of Asian Art and the National Museum of Natural History. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="sothebys"><p class="ref">Sotheby's. <i>Sotheby's</i>, <a href="https://www.sothebys.com" target="_blank" rel="noopener">www.sothebys.com</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="bremen"><p class="ref">Übersee-Museum Bremen. <i>museum-digital: global</i>, <a href="https://global.museum-digital.org" target="_blank" rel="noopener">global.museum-digital.org</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="uga"><p class="ref">University of Georgia, Franklin College of Arts and Sciences. <i>Franklin College Collections</i>, <a href="https://digitalcollections.franklin.uga.edu" target="_blank" rel="noopener">digitalcollections.franklin.uga.edu</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <div class="src" data-k="commons"><p class="ref">Wikimedia Commons. <i>Wikimedia Commons</i>, Wikimedia Foundation, <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">commons.wikimedia.org</a>. Accessed 7 Dec. 2026.</p><details><summary></summary><div class="items"></div></details></div>
+    <h3>Map</h3>
+    <p class="ref">Agafonkin, Volodymyr, et al. <i>Leaflet</i>. Version 1.9.4, 2023, <a href="https://leafletjs.com" target="_blank" rel="noopener">leafletjs.com</a>. Accessed 7 Dec. 2026.</p>
+    <p class="ref">Bostock, Mike. <i>World Atlas TopoJSON</i>. GitHub, <a href="https://github.com/topojson/world-atlas" target="_blank" rel="noopener">github.com/topojson/world-atlas</a>. Accessed 7 Dec. 2026.</p>
+    <p class="ref">Natural Earth. <i>Admin 0 – Countries, 1:50m Cultural Vectors</i>. North American Cartographic Information Society, <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener">www.naturalearthdata.com</a>. Accessed 7 Dec. 2026.</p>
     <p class="back"><a href="#" data-back="1">← Back to the gallery</a></p>
   </article>
 </section>
@@ -6928,14 +6962,28 @@ function render() {
   document.getElementById("mapwrap").hidden = view !== "map";
   document.getElementById("about").hidden = view !== "about";
   document.getElementById("reading").hidden = view !== "reading";
+  document.getElementById("credits").hidden = view !== "credits";
   document.querySelectorAll(".toptabs button").forEach(b => b.classList.toggle("on", b.dataset.v === view));
-  document.getElementById("filters").style.visibility = (view === "about" || view === "reading") ? "hidden" : "";
+  document.getElementById("filters").style.visibility = (view === "about" || view === "reading" || view === "credits") ? "hidden" : "";
   document.querySelectorAll(".views button").forEach(b => b.classList.toggle("on", b.dataset.v === view));
   if (view === "map") renderMap(shown);
   document.getElementById("grid").innerHTML = shown.map(card).join("");
   document.getElementById("count").textContent = `${shown.length} of ${ITEMS.length} items.`;
   document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b.dataset.t === current));
 }
+
+// Credits: group every item's citation under its source.
+const srcKey = i => { const u = String(i.source_url || ""), c = String(i.citation || "");
+  if (/wikimedia|wikipedia/.test(u)) return "commons"; if (/si\.edu|n2t\.net/.test(u)) return "si";
+  if (/museum-digital/.test(u)) return /Übersee/.test(c) ? "bremen" : "berlin";
+  const t = {"metmuseum":"met","mfa.org":"mfa","clevelandart":"cma","franklin.uga":"uga","tepapa":"tepapa","pookandpook":"pook","antiquesboutique":"antiques","sothebys":"sothebys","instagram":"insta","1stdibs":"1stdibs","happo-onsen":"happo","artic.edu":"aic","nhm.ac.uk":"nhm"};
+  for (const k in t) if (u.includes(t[k] === k ? k : k)) return t[k]; return "other"; };
+document.querySelectorAll("#credits .src").forEach(d => {
+  const its = ITEMS.filter(i => srcKey(i) === d.dataset.k).map(i => i.citation).sort((a, b) => a.localeCompare(b));
+  if (!its.length) { d.remove(); return; }
+  d.querySelector("summary").textContent = its.length === 1 ? "1 item" : its.length + " items";
+  d.querySelector(".items").innerHTML = its.map(c => `<p class="ref">${citeHTML(c)}</p>`).join("");
+});
 document.getElementById("filters").innerHTML = types.map(t => `<button data-t="${t}">${t}</button>`).join("");
 document.getElementById("filters").onclick = e => { if (e.target.dataset.t) { current = e.target.dataset.t; render(); } };
 document.getElementById("modes").onclick = e => { if (e.target.dataset.m) { mapMode = e.target.dataset.m; document.querySelectorAll("#modes button").forEach(b => b.classList.toggle("on", b.dataset.m === mapMode)); render(); } };
